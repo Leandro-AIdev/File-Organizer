@@ -1,85 +1,87 @@
 # 📁 File Organizer
 
-Automação desenvolvida em Python para organizar arquivos automaticamente em diferentes categorias, reduzindo o trabalho manual de organização de pastas.
+A Python automation tool that organizes files into different categories, reducing the manual effort required to keep folders organized.
 
-## 🎯 Objetivo
+## 🎯 Purpose
 
-O File Organizer identifica os arquivos presentes em uma pasta e os move automaticamente para pastas específicas de acordo com suas extensões.
+File Organizer scans a specified directory and automatically moves files into designated folders based on their file extensions.
 
-Por exemplo:
+For example:
 
 ```text
-.jpg  → Imagens
-.pdf  → Documentos
-.xlsx → Planilhas
+.jpg  → Images
+.pdf  → Documents
+.xlsx → Spreadsheets
 .mp4  → Videos
-.mp3  → Musicas
-.zip  → Compactados
+.mp3  → Audio
+.zip  → Archives
 ```
 
-## ✨ Funcionalidades
+## ✨ Features
 
-* Organização automática de arquivos
-* Criação das pastas de destino
-* Classificação por extensão
-* Movimentação automática dos arquivos
-* Prevenção de sobrescrita de arquivos existentes
-* Registro das operações realizadas
-* Relatório final da execução
-* Contagem de arquivos encontrados, movidos e com erro
+- Automatic file organization
+- Automatic creation of destination folders
+- File classification by extension
+- Automatic file movement
+- Prevention of accidental overwriting of existing files
+- Operation logging
+- Execution summary report
+- Counters for files found, successfully moved, and failed
 
-## 🛠️ Tecnologias
+## 🛠️ Technologies
 
-* Python 3
-* `pathlib`
-* `shutil`
-* `datetime`
+- Python 3
+- `pathlib`
+- `shutil`
+- `datetime`
 
-## 📂 Categorias
+## 📂 Supported Categories
 
-Atualmente o organizador trabalha com categorias como:
+The organizer currently supports categories such as:
 
-* Imagens
-* Documentos
-* Planilhas
-* Apresentações
-* Músicas
-* Vídeos
-* Compactados
+- Images
+- Documents
+- Spreadsheets
+- Presentations
+- Audio
+- Videos
+- Archives
 
-## ▶️ Como executar
+## ▶️ How to Run
 
-### 1. Clone o repositório
+### 1. Clone the Repository
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone URL_DO_REPOSITORY
 ```
 
-### 2. Entre na pasta
+Replace `URL_DO_REPOSITORY` with the actual repository URL.
+
+### 2. Navigate to the Project Directory
 
 ```bash
-cd file-organizer
+cd File-organizer
 ```
 
-### 3. Execute o programa
+### 3. Run the Program
 
 ```bash
 python main.py
 ```
 
-O programa irá analisar a pasta configurada e organizar os arquivos automaticamente.
+The program will scan the configured directory and automatically organize its files.
 
-## 📊 Exemplo de execução
+## 📊 Example Output
 
 ```text
-Arquivos encontrados: 11
-Movidos com sucesso: 11
-Erros: 0
+Files found: 11
+Successfully moved: 11
+Errors: 0
 
-Log: organizer.log
+Log file: organizer.log
 ```
 
-## 📋 Estrutura
+## 📋 Project Structure
 
 ```text
 File-organizer/
@@ -87,17 +89,17 @@ File-organizer/
 └── README.md
 ```
 
-## 🚧 Próximas melhorias
+## 🚧 Planned Improvements
 
-* Interface gráfica
-* Configuração das categorias pelo usuário
-* Modo de simulação antes de mover os arquivos
-* Maior controle sobre extensões
-* Melhor tratamento de arquivos desconhecidos
-* Relatórios mais detalhados
+- Graphical user interface (GUI)
+- User-configurable file categories
+- Dry-run mode to preview changes before moving files
+- More flexible file extension handling
+- Improved handling of unsupported or unknown file types
+- More detailed execution reports
 
-## 👨‍💻 Autor
+## 👨‍💻 Author
 
-Leandro
+Leandro Manfrotti
 
-Projeto desenvolvido como parte do portfólio de automação com Python.
+Developed as part of a Python automation portfolio.
